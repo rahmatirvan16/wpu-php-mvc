@@ -1,0 +1,13 @@
+{
+  "name": "phpmvc",
+  "version": "1.0.0",
+  "description": "PHP MVC Framework",
+  "scripts": {
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "devDependencies": {
+    "prettier": "^3.0.0",
+    "@prettier/plugin-php": "^0.22.2"
+  }
+}
